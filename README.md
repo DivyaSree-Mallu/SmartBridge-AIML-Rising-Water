@@ -228,13 +228,13 @@ The objective of this project is to predict flood occurrences using Machine Lear
 ---
 
 # Author
-K.Hareesh
+Divya Sree Mallu
 
 **Project Name:** Rising Waters – Intelligent Flood Prediction and Early Warning System
 
 **Deploy Link** https://rising-waters-qzpn.onrender.com
 
-**Demo Link** https://drive.google.com/file/d/138dHNk0Pdn93iUgsZC-SRm6B5CoGNUbr/view?usp=drivesdk
+**Demo Link** https://drive.google.com/file/d/1n_O0dv67A3qe1A45I-JO_EewGYtkvHFr/view?usp=sharing
 
 ---
 
